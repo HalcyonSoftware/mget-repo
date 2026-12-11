@@ -1,2 +1,2 @@
 # mget-repo
-moonget official repository
+moonget official repository template
