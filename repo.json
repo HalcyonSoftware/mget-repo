@@ -1,0 +1,21 @@
+{
+  "name": "moonget",
+  "description": "moonget repository template",
+  "packages": {
+    "hello-moonget": {
+      "version": "1.0.0",
+      "type": "file",
+      "url": "https://example.org/packages/hello-moonget",
+      "filename": "hello-moonget",
+      "size": 12345,
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    },
+    "my-program": {
+      "version": "2.0.0",
+      "type": "tar",
+      "url": "https://example.org/packages/my-program.tar.gz",
+      "size": 500000,
+      "sha256": "REPLACE_WITH_REAL_SHA256"
+    }
+  }
+}
